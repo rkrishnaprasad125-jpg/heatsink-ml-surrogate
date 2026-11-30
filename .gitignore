@@ -4,7 +4,7 @@ __pycache__/
 *.pyc
 
 # ANSYS project files (40+ MB, binary). Screenshots live in docs/ansys/ instead.
-ansys/
+/ansys/
 
 # Editor / OS clutter
 .vscode/
