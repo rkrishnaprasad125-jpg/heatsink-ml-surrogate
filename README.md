@@ -104,37 +104,7 @@ One FEA run takes about 226 ms. The GP is under 1 % error with only 100 training
 The real fan model moves the best fin count from **12 (constant h) to 9**. With too few fins most of the
 air passes without cooling much; with too many, the narrow channels choke the flow.
 
-## Run it
 
-```bash
-python -m venv .venv
-.venv\Scripts\activate            # Windows  (Linux/macOS: source .venv/bin/activate)
-pip install -r requirements.txt
-
-python 01_validate_fin.py          # FEA vs analytical fin solution
-python 02_simulate_one_heatsink.py # one heat sink, temperature map
-python 03_make_design_points.py    # Latin Hypercube table (also used for ANSYS)
-python 04_generate_dataset.py      # 1,000 train + 200 test FEA runs (~1.5 min)
-python 05_train_surrogate.py       # compare 6 models, save the best
-python 06_optimise.py              # optimisation, constant h vs real fan (~2 min)
-```
-
-## Repository layout
-
-```
-heatsink/            the package
-  design.py          design variables, constants, mass, validity checks
-  geometry.py        outline + gmsh meshing + boundary classification
-  solver.py          finite element solver (scikit-fem)
-  simulate.py        design in -> T_max, R_th, mass out
-  sampling.py        Latin Hypercube design sampling
-  airflow.py         fan curve, pressure drop, h correlation
-01_ ... 06_*.py      the pipeline, one script per step
-data/                datasets and the ANSYS comparison
-models/              trained surrogate (joblib)
-results/             all plots and result tables
-docs/                learning guide, ANSYS workflow, ANSYS screenshots
-```
 
 ## Assumptions and limitations
 
