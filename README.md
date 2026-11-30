@@ -18,6 +18,17 @@ to **0.11 % error** and runs **~5,000× faster**. That makes it practical to sea
 
 \*ANSYS uses a fixed ambient temperature, so the comparison excludes the 4.2 °C air-heating term that the optimiser adds.
 
+**Why is the optimum hotter than the baseline?** The goal is *minimum mass*, with 85 °C as a limit, not a
+target. The baseline runs at 58 °C, so 27 °C of allowed margin is paid for in extra aluminium. The optimiser
+removes material until the limit is just met. The same surrogate can answer the other questions too
+(all FEA-checked, same fan):
+
+| Question | Answer | vs baseline |
+|---|---|---|
+| Lightest design at or below 85 °C | 9 fins, 48.1 g, 85.0 °C | **−67 % mass** |
+| Lightest design as cool as the baseline (58 °C) | 13 fins × 1 × 23.5 mm, base 3 mm: 78.7 g, 58.2 °C | **−46 % mass** |
+| Coolest design at the baseline's mass (146 g) | 15 fins × 1 × 40 mm, base 5 mm: 145.8 g, 47.2 °C | **−11 °C** |
+
 ![Pareto front](results/06_pareto.png)
 
 ---
