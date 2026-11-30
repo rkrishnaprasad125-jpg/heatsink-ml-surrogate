@@ -1,0 +1,13 @@
+# Python virtual environment (500+ MB; recreate with pip install -r requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# ANSYS project files (40+ MB, binary). Screenshots live in docs/ansys/ instead.
+ansys/
+
+# Editor / OS clutter
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

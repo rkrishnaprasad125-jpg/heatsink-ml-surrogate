@@ -1,0 +1,12 @@
+# Libraries this project needs. Install them all with:
+#   python -m pip install -r requirements.txt
+# Tested with Python 3.12 and the versions below.
+numpy>=2.0          # fast arrays and maths
+scipy>=1.13         # sparse linear solvers, Latin Hypercube sampling
+scikit-fem>=10.0    # finite element (FEA) library
+gmsh>=4.13          # geometry + mesh generator
+meshio>=5.3         # mesh file helper
+matplotlib>=3.9     # plots
+pandas>=2.2         # data tables (CSV)
+scikit-learn>=1.5   # machine learning models
+joblib>=1.4         # saving / loading the trained model

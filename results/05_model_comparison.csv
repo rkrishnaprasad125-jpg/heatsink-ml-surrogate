@@ -1,0 +1,7 @@
+model,mean_error_pct,p95_error_pct,max_error_pct,R2,T_mae_C_at_40W,train_time_s,predict_us
+Gaussian process,0.1134,0.3047,0.8967,1.0,0.0637,84.995,41.7683
+Polynomial (degree 3),1.2936,2.7068,7.0417,0.9986,0.8216,0.0043,3.6879
+Neural network (MLP),2.8136,7.6532,12.3455,0.9922,1.7464,0.2431,4.1874
+Gradient boosting,3.2613,8.4671,20.3409,0.9775,2.1755,1.7294,64.1525
+Random forest,5.1096,11.6235,28.2498,0.9563,3.2149,1.1331,226.4535
+Linear regression,12.0995,26.325,42.9246,0.8509,7.4287,0.0154,2.4214
