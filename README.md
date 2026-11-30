@@ -38,6 +38,19 @@ Every link in the pipeline is checked before the next one relies on it.
 <img src="results/02_heatsink_temperature.png" width="49%" alt="Temperature field of the baseline heat sink">
 </p>
 
+### ANSYS Mechanical cross-check
+
+A parametric ANSYS Workbench model (DesignModeler parameters, worksheet named selections, MultiZone hex mesh)
+was solved at the baseline and at the optimum with the same loads.
+
+<p>
+<img src="docs/ansys/dp0_temperature.png" width="49%" alt="ANSYS baseline: 68.807 °C max">
+<img src="docs/ansys/optimum_temperature.png" width="49%" alt="ANSYS optimum: 80.758 °C max">
+</p>
+
+Left: baseline, 68.807 °C (Python 68.816 °C). Right: optimum, 80.758 °C (predicted 80.76 °C).
+More screenshots are in [`docs/ansys/`](docs/ansys/).
+
 ## How it works
 
 ```
